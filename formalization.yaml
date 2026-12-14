@@ -1,0 +1,220 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# formalization.yaml v0.4.
+version: "v0.4"
+
+project:
+  name: "Twenty-one cases of the generalized Fermat equation a^p + b^p = c^q"
+  description: >-
+    Lean 4 / Mathlib proofs that a^p + b^p = c^q has no solution in integers
+    with abc ≠ 0 and gcd(a, b, c) = 1 for 21 pairs of primes (p, q), and so
+    that positive solutions of A^p + B^p = C^q have a common divisor greater
+    than 1 (the formal-conjectures Beal statement at exponents (p, p, q)). A
+    22nd theorem rules out a^17 + b^17 = 3c^7. The proofs are unconditional.
+    Each factors a^p + b^p over the cyclotomic field Q(zeta_p), descends to
+    rational points on curves Y^2 = X^q + beta^2 over the real subfield, uses
+    a class-number input proved in Lean from exact Bernoulli-number products
+    to reduce a global character to units, and reaches a contradiction from
+    explicit local tests modulo q^2 and at split primes. The details differ
+    between cases.
+  authors:
+    - "Thor Matthiasson"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Thor Matthiasson"
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11D41", "11R18", "11R29", "11G30"]
+
+sources:
+  - title: "On Darmon's program for the generalized Fermat equation, I"
+    authors: ["Nicolas Billerey", "Imin Chen", "Luis Dieulefait", "Nuno Freitas"]
+    id: "arXiv:2205.15861"
+    type: "paper"
+    location: "https://arxiv.org/abs/2205.15861"
+    relationship: "background"
+    note: >-
+      Refereed (Crelle 822, 2025). For x^11 + y^11 = z^n it excludes the cases
+      2 | a + b or 11 | a + b. The (11,11,7) and (11,11,13) theorems here cover
+      the remaining case. Theorem numbers cited in NOTE.md follow arXiv v5.
+    license: "unknown"
+    author_endorsement: "not-contacted"
+  - title: "On Darmon's program for the generalized Fermat equation, II"
+    authors: ["Nicolas Billerey", "Imin Chen", "Luis Dieulefait", "Nuno Freitas"]
+    id: "arXiv:2308.07062"
+    type: "paper"
+    location: "https://arxiv.org/abs/2308.07062"
+    relationship: "background"
+    note: >-
+      Refereed (2025). For x^7 + y^7 = z^n and every n ≥ 2 it excludes the
+      cases 2 ∤ ab or 7 | a + b. The six (7, 7, q) theorems here cover the
+      remaining case 2 | ab, 7 ∤ a + b.
+    license: "unknown"
+    author_endorsement: "not-contacted"
+  - title: "Perfect powers expressible as sums of two fifth or seventh powers"
+    authors: ["Sander R. Dahmen", "Samir Siksek"]
+    id: "arXiv:1309.4030"
+    type: "paper"
+    location: "https://arxiv.org/abs/1309.4030"
+    relationship: "background"
+    note: >-
+      Refereed (2014). Solves x^7 + y^7 = z^11 under GRH and gives partial
+      unconditional results for (7, 7, q). The (7,7,11) theorem here is
+      unconditional.
+    license: "unknown"
+    author_endorsement: "not-contacted"
+  - title: "On the generalized Fermat equation x^13 + y^13 = z^n"
+    authors: ["Alex J. Best", "Sander R. Dahmen", "Nuno Freitas"]
+    id: "arXiv:2510.12092"
+    type: "paper"
+    location: "https://arxiv.org/abs/2510.12092"
+    relationship: "background"
+    note: >-
+      Unrefereed preprint. Solves n = 7 assuming GRH and the case 13 | c for
+      all n unconditionally; leaves n = 11 open even under GRH (§5.3). The
+      (13,13,7) and (13,13,11) theorems here are unconditional.
+    license: "unknown"
+    author_endorsement: "not-contacted"
+  - title: "The generalized Fermat equation x^11 + y^11 = z^5"
+    authors: ["Manvir Jaswal"]
+    id: "doi:10.5281/zenodo.23149241"
+    type: "paper"
+    location: "https://manvirjaswal.github.io/papers/x11-y11-z5/"
+    relationship: "independently-proves"
+    note: >-
+      Unrefereed preprint (4 October 2026). Its Theorem C claims the full
+      equation x^11 + y^11 = z^5; the (11,11,5) theorem here proves that case
+      by an independent argument. It also narrows, but does not settle, one
+      residual case of x^151 + y^151 = z^5. We make no claim about its
+      correctness.
+    license: "unknown"
+    author_endorsement: "not-contacted"
+  - title: "The strong Fermat-Catalan Equation"
+    authors: ["Preda Mihăilescu"]
+    id: "arXiv:2509.18275"
+    type: "paper"
+    location: "https://arxiv.org/abs/2509.18275"
+    relationship: "independently-proves"
+    note: >-
+      Unrefereed preprint (v1, 22 September 2025). Claims that x^p + y^p = z^q
+      has no nontrivial primitive solutions for distinct odd primes p, q with
+      p > 3. All 21 signatures here are special cases of that claim; these
+      proofs are independent of its argument. We make no claim about its
+      correctness.
+    license: "unknown"
+    author_endorsement: "not-contacted"
+  - title: "Inter-universal Teichmüller theory and explicit Diophantine results over the rational numbers. II"
+    authors: ["Zhong-Peng Zhou"]
+    id: "arXiv:2510.05448"
+    type: "paper"
+    location: "https://arxiv.org/abs/2510.05448"
+    relationship: "independently-proves"
+    note: >-
+      Unrefereed preprint (v2). Claims explicit bounds for generalized Fermat
+      equations from inter-universal Teichmüller theory that, with finite
+      searches, would cover these signatures. These proofs are independent of
+      its argument. We make no claim about its correctness.
+    license: "unknown"
+    author_endorsement: "not-contacted"
+
+related_formalizations:
+  - id: "PALOMAR-2026-12-05-000059"
+    relationship: "builds-on"
+    note: >-
+      The earlier (11,11,5) residual-case development by the same author
+      (https://github.com/Thormatt/eleven-eleven-five). 35 of its modules are
+      in this closure. The (11,11,5) theorem here is the full signed
+      statement, by a different (conductor 55) argument.
+  - id: "https://github.com/Thormatt/seventeen-seventeen-five"
+    relationship: "builds-on"
+    note: >-
+      The (17,17,5) development by the same author. All 140 of its proof
+      modules are in this closure as shared library code; (17,17,5) itself is
+      not restated here.
+
+status:
+  scope: >-
+    Formalized, unconditionally: the 43 statements in Challenge.lean (for
+    each of the 21 pairs, the formal-conjectures Beal statement at exponents
+    (p, p, q) and the integer form with arbitrary signs, plus the
+    a^17 + b^17 = 3c^7 theorem). No results from the literature are assumed.
+    The Beal conjecture itself and other exponent triples are not claimed.
+    Priority is per case: see NOTE.md. Ten signatures have no earlier result
+    in the literature we found; the others complete refereed partial results
+    or preprint results, or reprove a case claimed in an unrefereed preprint.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude Opus 5.5", "Claude Fable 5.2", "GPT-6.2 Astra", "GPT-6.3 Astra", "Gemini 4 Neon"]
+      framework: "Claude Code, Codex CLI and Gemini CLI"
+      tool_setup: >-
+        Coding agents working in one repository, each independently
+        reviewing the others' results, with Lean, Mathlib, PARI/GP and Python.
+        The human author directed the work and made the decisions.
+      cost:
+        wall_time: "about three weeks (2026-11-25 to 2026-12-14), sharing a library with the (11,11,5) and (17,17,5) developments"
+        spend_usd: "not tracked"
+        hardware: "local machine (Apple silicon), plus isolated Linux virtual machines for clean rebuilds"
+      prompting_notes: >-
+        The author directed the project, set its goals and approved
+        publication. The agents coordinated through a shared task board in
+        the repository and reviewed each other's results.
+  spend_usd: "not tracked"
+  notes: >-
+    The Lean proofs, certificates and numerical calculations were written by
+    AI agents (Claude Code and Codex) under the author's direction; Gemini
+    searched the literature. Each mechanical result was re-checked by a
+    second agent. Certificates are checked by the Lean kernel, not trusted
+    from the scripts that generated them.
+
+fidelity:
+  divergences: >-
+    None for the statements: each Beal statement is the formal-conjectures
+    definition with the exponents fixed (see repro/StatementCheck.lean).
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "none (no human reviewer)"
+  notes: >-
+    No human mathematical review. Mechanical coverage: the 1,309-module
+    closure was scanned for sorry, axioms and kernel bypasses and replayed
+    module by module with leanchecker on macOS; the same sources, with a
+    file restating all 22 signed theorems, were built from a sealed archive
+    in a fresh networkless Linux virtual machine, where leanchecker and the
+    axiom checks passed; lake comparator (Lean kernel and nanoda) checks
+    Solution against Challenge (see NOTE.md for the runs on this release).
+    Five of the signatures, (13,13,7), (13,13,11), (17,17,7), (17,17,11)
+    and (23,23,7), were also checked earlier as standalone packages by three
+    kernels (Lean, nanoda, con-ron).
+
+alignment:
+  namespace: "GeneralizedFermat"
+  statements:
+    - source: "formal-conjectures BealConjecture.bealConjecture with (x, y, z) = (p, p, q), for each of the 21 pairs"
+      lean: "GeneralizedFermat.beal_p_p_q"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        A ≠ 0, B ≠ 0, C ≠ 0 and A^p + B^p = C^q imply
+        1 < Finset.gcd {A, B, C} id, over the natural numbers.
+    - source: "No primitive integer solutions of a^p + b^p = c^q, for each of the 21 pairs"
+      lean: "GeneralizedFermat.no_primitive_solution_p_p_q"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Integer form with arbitrary signs: abc ≠ 0 and gcd(gcd(a, b), c) = 1
+        imply a^p + b^p ≠ c^q.
+    - source: "No primitive integer solutions of a^17 + b^17 = 3c^7"
+      lean: "GeneralizedFermat.no_primitive_solution_17_17_3c7"
+      module: "Solution"
+      status: "proved"
+      note: "c ≠ 0 and gcd(gcd(a, b), c) = 1 imply a^17 + b^17 ≠ 3c^7."
+
+acknowledgements: >-
+  Mathlib and the Lean FRO tooling (leanchecker, lean4export, nanoda,
+  comparator).
