@@ -26,7 +26,23 @@ classification:
   arxiv: ["math.NT"]
   msc2020: ["11D41", "11R18", "11R29", "11G30"]
 
+repository:
+  role: "substantive-development"
+
 sources:
+  - title: "Original proofs in this repository"
+    authors: ["Thor Matthiasson"]
+    type: "original-proof"
+    relationship: "other"
+    note: >-
+      The arguments for all 22 theorems are first presented by this
+      formalization (written by AI agents under the author's direction).
+      For ten signatures, (17,17,7), (17,17,11), (17,17,13), (23,23,7),
+      (23,23,11), (29,29,7), (41,41,7), (47,47,13), (197,197,7) and the
+      equation a^17 + b^17 = 3c^7, no earlier result was found. For the
+      others the entries below record the earlier partial, conditional or
+      claimed results. See NOTE.md for the per-case status.
+    author_endorsement: "n/a"
   - title: "On Darmon's program for the generalized Fermat equation, I"
     authors: ["Nicolas Billerey", "Imin Chen", "Luis Dieulefait", "Nuno Freitas"]
     id: "arXiv:2205.15861"

@@ -1,5 +1,7 @@
 # Twenty-one cases of the generalized Fermat equation a^p + b^p = c^q
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25216722.svg)](https://doi.org/10.5281/zenodo.25216722)
+
 Lean 4 / Mathlib proofs, with no `sorry` and no added axioms, that for each pair (p, q) below the equation
 
     a^p + b^p = c^q
