@@ -48,3 +48,18 @@ They are not refereed or widely accepted, and they are not counted as solutions 
 - **Theorem numbering.** The citations to BCDF I use the arXiv v5 numbering; the published version is numbered differently.
 
 The survey was done by an AI agent (Gemini) and spot-checked by a second agent (Claude) against the full texts of BDF §5.3 and BCDF II. Corrections are welcome.
+
+## Checks performed
+
+All on the files of commit `3ad5b70` (the proof files, `Challenge.lean`, `Solution.lean`, `comparator.json` and the build configuration are byte-identical in this commit).
+
+| Check | Result |
+|---|---|
+| `repro/reproduce.sh` from a clean checkout (macOS, Apple silicon, Lean 4.36.0) | PASS. 1,309 closure modules scanned with nothing forbidden; `leanchecker` accepted all 1,309 (4 h 40 min); all 64 axiom reports, including the 21 formal-conjectures variants, are exactly `[propext, Classical.choice, Quot.sound]` |
+| `lake comparator` (Lean kernel and nanoda), unsandboxed on macOS where `bwrap` is unavailable | PASS. Both kernels accept `Solution` against `Challenge` for all 43 theorems |
+| Placeholder control: `Challenge` judged as its own solution | Rejected with `Illegal axiom detected: 'sorryAx'` |
+| Clean build from a sealed source archive in a fresh, networkless Linux virtual machine (unprivileged user; the same 1,309 proof files plus a file restating the 22 signed theorems) | PASS. Build without warnings; `leanchecker` on the restatement module passed; all 22 axiom reports standard |
+
+Five of the signatures, (13,13,7), (13,13,11), (17,17,7), (17,17,11) and (23,23,7), were also checked earlier as standalone challenge and solution packages by three independent kernels (Lean, nanoda and con-ron), with sandboxed comparator runs on Linux.
+
+An earlier attempt at the placeholder control exported the challenge by hand with `leanexport`. The export tool crashed, so the comparator failed for an unrelated reason ("Const not found"). That attempt does not count, and the control above replaced it.
