@@ -6,7 +6,7 @@ Lean 4 / Mathlib proofs, with no `sorry` and no added axioms, that for each pair
 
     a^p + b^p = c^q
 
-has **no solution in integers with abc ≠ 0 and gcd(a, b, c) = 1**, whatever the signs. Each case implies the Beal conjecture at exponents (p, p, q) as stated in Google DeepMind's [formal-conjectures](https://github.com/google-deepmind/formal-conjectures): positive solutions of A^p + B^p = C^q have a common divisor greater than 1. A further theorem rules out a^17 + b^17 = 3c^7. Nothing here assumes GRH or any other conjecture. **The Beal conjecture itself remains open.**
+has **no solution in integers with abc ≠ 0 and gcd(a, b, c) = 1**, whatever the signs. Each case implies the Beal conjecture at exponents (p, p, q) as stated in Google DeepMind's [formal-conjectures](https://github.com/google-deepmind/formal-conjectures): positive solutions of A^p + B^p = C^q have a common divisor greater than 1. A further theorem rules out primitive integer solutions of a^17 + b^17 = 3c^7 with c ≠ 0. The condition c ≠ 0 is needed, since (1, −1, 0) is a primitive solution. Nothing here assumes GRH or any other conjecture. **The Beal conjecture itself remains open.**
 
 The statements to audit are in [`Challenge.lean`](Challenge.lean). It uses only integer and natural-number arithmetic, with no definitions from the proof development. All theorems are in the namespace `GeneralizedFermat`.
 
@@ -31,9 +31,9 @@ The statements to audit are in [`Challenge.lean`](Challenge.lean). It uses only 
 | (29, 29, 7) | `beal_29_29_7`, `no_primitive_solution_29_29_7` | None found |
 | (41, 41, 7) | `beal_41_41_7`, `no_primitive_solution_41_41_7` | None found |
 | (47, 47, 13) | `beal_47_47_13`, `no_primitive_solution_47_47_13` | None found |
-| (151, 151, 5) | `beal_151_151_5`, `no_primitive_solution_151_151_5` | Partial (refereed) |
+| (151, 151, 5) | `beal_151_151_5`, `no_primitive_solution_151_151_5` | Partial (refereed: Chen–Koutsianas, cases 2 ∤ ab, 5 ∣ ab and 2 ∣ ab, 5 ∤ ab) |
 | (197, 197, 7) | `beal_197_197_7`, `no_primitive_solution_197_197_7` | None found |
-| a^17 + b^17 = 3c^7 | `no_primitive_solution_17_17_3c7` | None found |
+| a^17 + b^17 = 3c^7 (c ≠ 0) | `no_primitive_solution_17_17_3c7` | None found |
 
 ## How the proofs work
 

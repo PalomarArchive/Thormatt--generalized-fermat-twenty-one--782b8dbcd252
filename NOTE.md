@@ -12,7 +12,7 @@ Notation: (p, p, q) means a^p + b^p = c^q. A negative search ("none found") is e
 | (7,7,43) | Partial, as for (7,7,23) | yes | Same |
 | (7,7,71) | Partial, as for (7,7,23) | yes | Same |
 | (7,7,197) | Partial: 2 ∤ ab or 7 ∣ a+b (BCDF II) | yes | Same |
-| (11,11,5) | Partial (refereed). **Full unconditional claim in an unrefereed preprint by Jaswal** (Zenodo 23149241, Thm C, October 2026). **Our own earlier release** (December 2026; DOI 10.5281/zenodo.24851522; Palomar PALOMAR-2026-12-05-000059; formal-conjectures `beal_conjecture.variants.eleven_eleven_five_residual`) proved the residual case left open by the refereed work | partial yes; full claim no | The full signed statement, by a different (conductor-55) argument |
+| (11,11,5) | Partial (refereed): the cases 2 ∤ ab, 5 ∣ ab and 2 ∣ ab, 5 ∤ ab (Chen–Koutsianas, arXiv:2210.02316, Thm 1.1), and further cases from Billerey–Chen–Dieulefait–Freitas ("BCDF I"). **Full unconditional claim in an unrefereed preprint by Jaswal** (Zenodo 23149241, Thm C, October 2026). **Our own earlier release** (December 2026; DOI 10.5281/zenodo.24851522; Palomar PALOMAR-2026-12-05-000059; formal-conjectures `beal_conjecture.variants.eleven_eleven_five_residual`) proved the residual case left open by the refereed work | partial yes; full claim no | The full signed statement, by a different (conductor 55) argument |
 | (11,11,7) | Partial: 2 ∣ a+b or 11 ∣ a+b (Billerey–Chen–Dieulefait–Freitas, "BCDF I", Crelle 822, 2025) | yes | Removes the residual case |
 | (11,11,13) | Partial, as for (11,11,7) (BCDF I) | yes | Same |
 | (13,13,7) | Full solution under GRH; unconditionally, the case 13 ∣ c (Best–Dahmen–Freitas, arXiv:2510.12092, preprint) | no | Unconditional, all cases |
@@ -25,9 +25,9 @@ Notation: (p, p, q) means a^p + b^p = c^q. A negative search ("none found") is e
 | (29,29,7) | None found | — | Same |
 | (41,41,7) | None found | — | Same |
 | (47,47,13) | None found | — | Same |
-| (151,151,5) | Partial (refereed); an unrefereed preprint by Jaswal narrows one residual case but does not settle it | partial yes | Settles all remaining cases |
+| (151,151,5) | Partial: no non-trivial primitive solutions when 2 ∤ ab and 5 ∣ ab, or 2 ∣ ab and 5 ∤ ab (Chen–Koutsianas, arXiv:2210.02316, Thm 1.1, for all exponents n ≥ 3; to appear in Algebra & Number Theory). An unrefereed preprint by Jaswal (Zenodo 23149241, Thms A–B) further restricts the case gcd(ab, 10) = 1 to ab ≡ −1 (mod 5), without settling it | yes (Chen–Koutsianas) | Settles the remaining cases 10 ∣ ab and gcd(ab, 10) = 1 |
 | (197,197,7) | None found | — | Settles a case with no earlier result found |
-| a^17 + b^17 = 3c^7 | None found; nearby family results (Freitas–Najman; the r ∈ {5, 7, 13} cases of x^r + y^r = 3z^n) do not apply | — | Settles a case with no earlier result found |
+| a^17 + b^17 = 3c^7 (primitive solutions with c ≠ 0) | None found; nearby family results (Freitas–Najman; the r ∈ {5, 7, 13} cases of x^r + y^r = 3z^n) do not apply | — | Settles a case with no earlier result found |
 
 Asymptotic and ineffective theorems for (p, p, q) were checked and do not give these specific cases with explicit bounds (Billerey–Chen–Dieulefait–Freitas 2017; the work cited as KMO; Mocanu).
 
@@ -35,7 +35,7 @@ Asymptotic and ineffective theorems for (p, p, q) were checked and do not give t
 
 These preprints claim results that would include many or all rows above:
 - Mihăilescu, arXiv:2509.18275;
-- Zhou, arXiv:2510.05448 (via inter-universal Teichmüller theory);
+- Zhou, arXiv:2510.05448 (via inter-universal Teichmüller theory). We saw only parts of version 2 and could not confirm which of these signatures, in particular the (7, 7, q) cases, its claims cover;
 - for some (7, 7, q) rows, a December 2026 preprint by Eriksson.
 
 They are not refereed or widely accepted, and they are not counted as solutions here.

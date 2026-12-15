@@ -9,7 +9,7 @@ abstract: >-
   (11,13), (13,7), (13,11), (17,7), (17,11), (17,13), (23,7), (23,11),
   (29,7), (41,7), (47,13), (151,5) and (197,7). Each implies the
   formal-conjectures Beal statement at exponents (p, p, q). A further theorem
-  rules out a^17 + b^17 = 3c^7. The proofs were written by AI coding agents
+  rules out primitive integer solutions of a^17 + b^17 = 3c^7 with c ≠ 0. The proofs were written by AI coding agents
   (Claude Code and Codex) under the author's direction, with literature
   searches by Gemini, and have had no human mathematical review. Several cases
   are covered by broader claims in unrefereed preprints (Mihăilescu,
